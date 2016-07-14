@@ -22,7 +22,8 @@
     * NOTE: this coordinate (RA, DEC, EQUINOX) is the catalog position of the star of interest, not the measured position in the astrometric solve of this image.  This is done to make this coordinate identical across different image sequences, images, and units.
 * OBSTIME: ISO formatted time (UT) at which the first image of the sequence was taken
 * TIMENNNN: ISO formatted time (UT) at which the NNNNth image was taken.
-    * NOTE: There will be NNNN instances of this keyword from 0001 to NNNN where NNNN is the number of images in the sequence.  These are all recorded because we can not assume perfect spacing of each image acquisition and it allows for the loss or filtering out of images which creates gaps within the sequence.  Each instance of this keyword should match the OBSTIME keyword of the image which it corresponds to.
+    * NOTE: There will be NNNN instances of this keyword (similarly EXPTNNNN below) from 0001 to NNNN where NNNN is the number of images in the sequence.  These are all recorded because we can not assume perfect spacing of each image acquisition and it allows for the loss or filtering out of images which creates gaps within the sequence.  Each instance of this keyword should match the OBSTIME keyword of the image which it corresponds to.
+* EXPTNNNN: Exposure time in seconds for the NNNNth image in the cube.
 * XPIXORG: The X pixel position of the (0,0) pixel in the postage stamp within the original image.
 * YPIXORG: The Y pixel position of the (0,0) pixel in the postage stamp within the original image.
     * NOTE:  The (0,0) pixel in each image should always be the same color in the Bayer array (i.e. red).
