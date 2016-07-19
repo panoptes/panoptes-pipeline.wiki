@@ -26,3 +26,9 @@ PSC/unitid/cameraid/start_time/picid.fits
 The PIAA algorithm operates on each batch of PSCs and outputs light curve JSON files. These are stored in a separate file structure on the unit and copied to the cloud, organized by PICID:
 
 LC/picid/unitid/cameraid/start_time.json
+
+# Master Light Curves
+
+An algorithm will operate on all of the light curves for each PIC object on the cloud, and output a master light curve for every object to a Cloud Storage bucket. These will be named with the PICID, and for now are stored as JSON objects like the light curve segments:
+
+MLC/picid.json 
