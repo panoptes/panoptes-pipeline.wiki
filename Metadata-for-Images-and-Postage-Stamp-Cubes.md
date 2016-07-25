@@ -1,8 +1,6 @@
 # Terminology
 
-* **unitid**: Name of unit, e.g. PAN007
-* **cameraid**: First six digits of camera serial number, e.g. ee1d07
-* **PIC**: PANOPTES Input Catalog star.
+See [Terminology](https://github.com/panoptes/PIAA/wiki/Terminology) page.
 
 # List of metadata to add to each image:
 
