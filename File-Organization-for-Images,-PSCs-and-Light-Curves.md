@@ -8,8 +8,8 @@ Lowercase items are variable.
 
 Stored on unit, by field:
 
-field/cameraid/start_time.cr2 (raw image files)  
-field/cameraid/start_time.jpg (jpg files)
+`field/cameraid/seq_time/img_time.cr2` (raw image files)
+`field/cameraid/seq_time/img_time.jpg` (jpg files)
 
 # Postage Stamp Cubes (PSCs)
 
