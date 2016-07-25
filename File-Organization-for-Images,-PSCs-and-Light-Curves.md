@@ -1,10 +1,6 @@
 # Terminology
 
-* **field:** Name of the target field which the unit was commanded to point to (to be defined)  
-* **unitid:** Name of unit, e.g. PAN007  
-* **cameraid:** First six digits of camera serial number, e.g. ee1d07  
-* **start_time:** ISO formatted time (UT) at which the first image of the sequence was taken  
-* **picid:** PANOPTES Input Catalog star
+See [Terminology](https://github.com/panoptes/PIAA/wiki/Terminology/) page
 
 Lowercase items are variable.
 
