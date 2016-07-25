@@ -4,7 +4,7 @@ See [Terminology](https://github.com/panoptes/PIAA/wiki/Terminology) page.
 
 # List of metadata to add to each image:
 
-For descriptions of most keywords see:  
+For descriptions of common FITS keywords see:  
 http://heasarc.gsfc.nasa.gov/docs/fcg/standard_dict.html  
 http://heasarc.gsfc.nasa.gov/docs/fcg/common_dict.html
 
