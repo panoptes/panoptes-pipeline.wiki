@@ -4,21 +4,41 @@ See [Terminology](https://github.com/panoptes/PIAA/wiki/Terminology) page.
 
 # List of metadata to add to each image:
 
-* SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[start_time_of_sequence]` (e.g. `PAN001_ee1d07_20160705_010203UT`)
-* IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[start_time_of_image]` (e.g. `PAN001A_20160705_010203UT`)
+For descriptions of most keywords see:  
+http://heasarc.gsfc.nasa.gov/docs/fcg/standard_dict.html  
+http://heasarc.gsfc.nasa.gov/docs/fcg/common_dict.html
+
+* SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001_ee1d07_20160705_010203UT`)
+* IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001A_20160705_010203UT`)
 * FIELD: the name of the target field which the unit was commanded to point to. (*to be defined*)
 * RA: right ascension of the pointing center in HH:MM:SS.S format (in FK5 system)
 * DEC: declination of the pointing center in HH:MM:SS.S format (in FK5 system)
+* RA_NOM: The nominal RA (e.g. where the unit thinks it was pointed)
+* DEC_NOM: The nominal declination (e.g. where the unit thinks it was pointed)
 * EQUINOX: equinox of the RA and DEC coordinates (should be J2000)
-* OBSTIME: ISO formatted time (UT) at which image was taken (image start)
-* EXPTIME: exposure time of the image
+* DATE-OBS: ISO formatted time (UT) at which image was taken (e.g. `yyyy-mm-ddThh:mm:ss.sss`)
+* EXPTIME: exposure time of the image in seconds
+* CREATOR: Software name and version (e.g. `POCSv20160712`)
+* INSTRUME: The camera id (e.g. `ee1d07`)
+* OBSERVER: The unit id (e.g. `PAN001`)
+* ORIGIN: Organization responsible for image (e.g. `Project PANOPTES`)
+* TITLE: Display name for PIC
+* AIRMASS: Airmass at start of observation
+* FILENAME: The original filename of the image
+* FILTER: The filter used (e.g. RGGB for the Bayer array)
+* LATITUDE: The latitude of the unit in degrees
+* LONGITUDE: The longitude of the unit in degrees
+* MOONANGL: The angle of separation with the moon in degrees
+* ORIENTAT: Degrees east of north of the image
+* BITPIX: The number of bits of the image
+* BZERO: The zero point
+* BSCALE: Scaling factor
 
 ... more to come
 
-
 # List of metadata to add to each Postage Stamp Cube (PSC):
 
-* SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[start_time_of_sequence]` (e.g. `PAN001A_20160705_010203UT`)
+* SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001A_20160705_010203UT`)
 * FIELD: the name of the target field which the unit was commanded to point to (*to be determined*)
 * RA: right ascension of the star in this PSC in HH:MM:SS.S format (in FK5 system)
 * DEC: declination of the star in this PSC in HH:MM:SS.S format (in FK5 system)
