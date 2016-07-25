@@ -16,7 +16,7 @@ See [Terminology](https://github.com/panoptes/PIAA/wiki/Terminology) page.
 ... more to come
 
 
-# List of metadata to add to each postage stamp cube (PSC):
+# List of metadata to add to each Postage Stamp Cube (PSC):
 
 * SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[start_time_of_sequence]` (e.g. `PAN001A_20160705_010203UT`)
 * FIELD: the name of the target field which the unit was commanded to point to (*to be determined*)
