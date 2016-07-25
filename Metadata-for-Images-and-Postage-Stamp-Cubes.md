@@ -8,31 +8,53 @@ For descriptions of common FITS keywords see:
 http://heasarc.gsfc.nasa.gov/docs/fcg/standard_dict.html  
 http://heasarc.gsfc.nasa.gov/docs/fcg/common_dict.html
 
+From POCS:
+
 * SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001_ee1d07_20160705_010203UT`)
 * IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001A_20160705_010203UT`)
 * FIELD: the name of the target field which the unit was commanded to point to. (*to be defined*)
-* RA: right ascension of the pointing center in HH:MM:SS.S format (in FK5 system)
-* DEC: declination of the pointing center in HH:MM:SS.S format (in FK5 system)
 * RA_NOM: The nominal RA (e.g. where the unit thinks it was pointed)
 * DEC_NOM: The nominal declination (e.g. where the unit thinks it was pointed)
 * EQUINOX: equinox of the RA and DEC coordinates (should be J2000)
-* DATE-OBS: ISO formatted time (UT) at which image was taken (e.g. `yyyy-mm-ddThh:mm:ss.sss`)
-* EXPTIME: exposure time of the image in seconds
+* AIRMASS: Airmass at start of observation
+* FILTER: The filter used (e.g. RGGB for the Bayer array)
+* LATITUDE: The latitude of the unit in degrees
+* LONGITUDE: The longitude of the unit in degrees
+* MOONANGL: The angle of separation with the moon in degrees
 * CREATOR: Software name and version (e.g. `POCSv20160712`)
 * INSTRUME: The camera id (e.g. `ee1d07`)
 * OBSERVER: The unit id (e.g. `PAN001`)
 * ORIGIN: Organization responsible for image (e.g. `Project PANOPTES`)
 * TITLE: Display name for PIC
-* AIRMASS: Airmass at start of observation
-* FILENAME: The original filename of the image
-* FILTER: The filter used (e.g. RGGB for the Bayer array)
-* LATITUDE: The latitude of the unit in degrees
-* LONGITUDE: The longitude of the unit in degrees
-* MOONANGL: The angle of separation with the moon in degrees
+
+From plate-solve:
+
+* RA: right ascension of the pointing center in HH:MM:SS.S format (in FK5 system)
+* DEC: declination of the pointing center in HH:MM:SS.S format (in FK5 system)
 * ORIENTAT: Degrees east of north of the image
 * BITPIX: The number of bits of the image
 * BZERO: The zero point
 * BSCALE: Scaling factor
+
+From EXIF:
+
+* ISO       :    ISO
+* EXPTIME   :    ExposureTime
+* CAM-TEMP  :    CameraTemperature
+* CIRC-CONF :    CircleOfConfusion
+* COLOR-TEMP:    ColorTempMeasured
+* DATE-OBS  :    DateTimeOriginal
+* FILENAME  :    FileName
+* INT-SERIAL:    InternalSerialNumber
+* CAM-SERIAL:    SerialNumber
+* MEAS-EV   :    MeasuredEV
+* MEAS-EV2  :    MeasuredEV2
+* MEAS-RGGB :    MeasuredRGGB
+* WHITE-LVLN:    NormalWhiteLevel
+* WHITE-LVLS:    SpecularWhiteLevel
+* RED-BAL   :    RedBalance
+* BLU-BAL   :    BlueBalance
+* WB-RGGB   :    WB_RGGBLevelAsShot
 
 ... more to come
 
