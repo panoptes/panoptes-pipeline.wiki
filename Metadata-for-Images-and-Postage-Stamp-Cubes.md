@@ -21,6 +21,7 @@ From POCS:
 * LATITUDE: The latitude of the unit in degrees
 * LONGITUDE: The longitude of the unit in degrees
 * MOONANGL: The angle of separation with the moon in degrees
+* MOONFRAC: Fraction of moon illuminated from 0.0 to 1.0
 * CREATOR: Software name and version (e.g. `POCSv20160712`)
 * INSTRUME: The camera id (e.g. `ee1d07`)
 * OBSERVER: The unit id (e.g. `PAN001`)
