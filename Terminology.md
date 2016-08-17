@@ -7,5 +7,5 @@
 * **PICID**: PIC identification
 * **POCS**: PANOPTES Observatory Control System
 * **PSC**: Postage Stamp Cube
-* **seq_time:** ISO formatted time (UT) at which the first image of the sequence was taken
+* **seq_time:** ISO formatted time (UT) at which the `observation` was selected
 * **unitid**: Name of unit, e.g. PAN007
