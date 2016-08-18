@@ -13,8 +13,8 @@ From POCS:
 * SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001_ee1d07_20160705_010203UT`)
 * IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001A_20160705_010203UT`)
 * FIELD: the name of the target field which the unit was commanded to point to. (*to be defined*)
-* RA_NOM: The nominal RA (e.g. where the unit thinks it was pointed)
-* DEC_NOM: The nominal declination (e.g. where the unit thinks it was pointed)
+* RA-NOM: The nominal RA (e.g. where the unit thinks it was pointed)
+* DEC-NOM: The nominal declination (e.g. where the unit thinks it was pointed)
 * EQUINOX: equinox of the RA and DEC coordinates (should be J2000)
 * AIRMASS: Airmass at start of observation
 * FILTER: The filter used (e.g. RGGB for the Bayer array)
