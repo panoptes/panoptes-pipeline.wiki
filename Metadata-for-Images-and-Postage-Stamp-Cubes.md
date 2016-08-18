@@ -20,6 +20,7 @@ From POCS:
 * FILTER: The filter used (e.g. RGGB for the Bayer array)
 * LATITUDE: The latitude of the unit in degrees
 * LONGITUDE: The longitude of the unit in degrees
+* ELEV: Elevation of the unit in meters
 * MOONANGL: The angle of separation with the moon in degrees
 * MOONFRAC: Fraction of moon illuminated from 0.0 to 1.0
 * CREATOR: Software name and version (e.g. `POCSv20160712`)
