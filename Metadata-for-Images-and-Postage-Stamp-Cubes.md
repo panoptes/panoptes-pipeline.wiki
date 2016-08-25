@@ -13,30 +13,30 @@ From POCS:
 * SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001_ee1d07_20160705_010203UT`)
 * IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001A_20160705_010203UT`)
 * FIELD: the name of the target field which the unit was commanded to point to. (*to be defined*)
-* RA-NOM: The nominal RA (e.g. where the unit thinks it was pointed)
-* DEC-NOM: The nominal declination (e.g. where the unit thinks it was pointed)
+* RA-MNT: The nominal RA (e.g. where the unit thinks it was pointed)
+* HA-MNT: The nominal HA (e.g. where the unit thinks it was pointed)
+* DEC-MNT: The nominal declination (e.g. where the unit thinks it was pointed)
 * EQUINOX: equinox of the RA and DEC coordinates (should be J2000)
 * AIRMASS: Airmass at start of observation
 * FILTER: The filter used (e.g. RGGB for the Bayer array)
 * LATITUDE: The latitude of the unit in degrees
 * LONGITUDE: The longitude of the unit in degrees
 * ELEV: Elevation of the unit in meters
-* MOONANGL: The angle of separation with the moon in degrees
+* MOONSEP: The angle of separation with the moon in degrees
 * MOONFRAC: Fraction of moon illuminated from 0.0 to 1.0
 * CREATOR: Software name and version (e.g. `POCSv20160712`)
 * INSTRUME: The camera id (e.g. `ee1d07`)
 * OBSERVER: The unit id (e.g. `PAN001`)
 * ORIGIN: Organization responsible for image (e.g. `Project PANOPTES`)
-* TITLE: Display name for PIC
+* BITPIX: The number of bits of the image
+* BZERO: The zero point
+* BSCALE: Scaling factor
 
 From plate-solve:
 
 * RA: right ascension of the pointing center in HH:MM:SS.S format (in FK5 system)
 * DEC: declination of the pointing center in HH:MM:SS.S format (in FK5 system)
 * ORIENTAT: Degrees east of north of the image
-* BITPIX: The number of bits of the image
-* BZERO: The zero point
-* BSCALE: Scaling factor
 
 From EXIF:
 
