@@ -11,7 +11,7 @@ http://heasarc.gsfc.nasa.gov/docs/fcg/common_dict.html
 From POCS:
 
 * SEQID: a unique identifier for each image sequence.  Proposed format is `[unitid]_[cameraid]_[seq_time]` (e.g. `PAN001_ee1d07_20160705_010203UT`)
-* IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[start_time]` (e.g. `PAN001A_20160705_010409UT`)
+* IMAGEID: a unique identifier of each image.  Proposed format is `[unitid]_[cameraid]_[start_time]` (e.g. `PAN001A_ee1d07_20160705_010409UT`)
 * FIELD: the name of the target field which the unit was commanded to point to. (*to be defined*)
 * RA-MNT: The nominal RA (e.g. where the unit thinks it was pointed)
 * HA-MNT: The nominal HA (e.g. where the unit thinks it was pointed)
