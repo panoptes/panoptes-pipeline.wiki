@@ -28,9 +28,6 @@ From POCS:
 * INSTRUME: The camera id (e.g. `ee1d07`)
 * OBSERVER: The unit id (e.g. `PAN001`)
 * ORIGIN: Organization responsible for image (e.g. `Project PANOPTES`)
-* BITPIX: The number of bits of the image
-* BZERO: The zero point
-* BSCALE: Scaling factor
 
 From plate-solve:
 
